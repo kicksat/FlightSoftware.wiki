@@ -6,4 +6,7 @@ Data Block Organization: https://docs.google.com/spreadsheets/d/1dCQ0tn_JHHExXTl
 
 Useful info on interfacing with a microSD: https://openlabpro.com/guide/interfacing-microcontrollers-with-sd-card/ 
 
+Reassigning pins, look in this directory (C:\Users\candre1\AppData\Local\Arduino15\packages\SparkFun\hardware\samd\1.4.0\variants\SparkFun_SAMD_Mini) or similar --> look at the file variants.h and switch the redefine. NOTE: you will still need to tell a pin when it is in alternate mode (ie.   pinPeripheral(7, PIO_SERCOM_ALT);    ) in your setup() 
+
+
 
