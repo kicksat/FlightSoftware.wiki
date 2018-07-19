@@ -1,0 +1,1 @@
+DO NOT power the HOPERF RFM23BP with 5V logic. The proper logic level is 3.3V. The HOPERF RFM23BP should be powered (VCC), however, with a 5V power supply.
