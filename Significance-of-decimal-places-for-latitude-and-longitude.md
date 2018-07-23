@@ -1,5 +1,9 @@
 
 1.     The sign tells us whether we are north or south, east or west on the globe.
+  North = +
+  South = -
+  East = +
+  West = -
 2.     A nonzero hundreds digit tells us we're using longitude, not latitude!
 3.     The tens digit gives a position to about 1,000 kilometers. It gives us useful information about what continent or ocean we are on.
 4.     The units digit (one decimal degree) gives a position up to 111 kilometers (60 nautical miles, about 69 miles). It can tell us roughly what large state or country we are in.
