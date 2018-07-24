@@ -1,8 +1,8 @@
-1 log entry (with human readable tags) = 145 bytes
-1 log entry (without tags) = 65 bytes
-chirp header data (log num, power info) = 6 bytes
-GPS data = 35 bytes (with header)
-IMU data = 72 bytes (with header)
+-1 log entry (with human readable tags) = 145 bytes
+-1 log entry (without tags) = 65 bytes
+-chirp header data (log num, power info) = 6 bytes
+-GPS data = 35 bytes (with header)
+-IMU data = 72 bytes (with header)
 
 Baud Rate: 1200
 Transmission Window: 2.5 min
