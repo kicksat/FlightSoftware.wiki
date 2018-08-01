@@ -1,4 +1,4 @@
-- 1 log entry (with human readable tags) = 125 bytes
+- 1 log entry (with human readable tags) = 126 bytes
 - 1 log entry (without tags) = 65 bytes
 - chirp header data (log num, power info) = 6 bytes
 - GPS data = 35 bytes (with header)
