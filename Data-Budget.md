@@ -17,6 +17,6 @@ Transmission Window: 2.3 min
 1 log entry includes: log num, status byte, battery current, battery voltage, solar panel current, GPS (date and time, latitude, longitude, altitude), IMU(gyro xyz, acceleration xyz, compass xyz), command data
 ****IMU, GPS, and command data will be zero if component is off or no commands were recieved*****
 
-[LN__,SB_,IB_,VB_,IS_,D&T____,LAT____,LON____,ALT____,GYR[____,____,____],ACC[____,____,____],CMP[____,____,____],COM________]
+[LN int,SB byte,IB byte,VB byte,IS byte,D&T float,LAT float,LON float,ALT float,GYR[float,float,float],ACC[float,float,float],CMP[float,float,float],COM 8bytes]
 
 1 chirp header includes: log num, status byte, battery current, battery voltage, solar panel current
